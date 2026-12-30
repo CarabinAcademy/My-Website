@@ -20,8 +20,8 @@ body {
   min-width: 280px;
   background-color: var(--color-bg);
   background-image:
-    linear-gradient(color-mix(in srgb, var(--color-primary) 5%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--color-primary) 5%, transparent) 1px, transparent 1px);
+    linear-gradient(color-mix(in srgb, var(--color-primary) 14%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--color-primary) 14%, transparent) 1px, transparent 1px);
   background-size: calc(var(--space) * 2) calc(var(--space) * 2);
   color: var(--color-text);
   font-family: var(--font-main);
